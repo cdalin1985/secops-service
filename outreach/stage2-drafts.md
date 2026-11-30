@@ -11,7 +11,7 @@ is stored in this file.
 
 ## (i) Lawyer — fixed-fee quote request
 
-**Send to:** 1–3 business or technology lawyers licensed in `[STATE]` (to be picked).
+**Send to:** 1–3 business or technology lawyers at remote-friendly US firms (to be picked; owner chose remote over in-state on 2026-11-30).
 
 **Subject:** Fixed-fee quote: client authorization form, services agreement and liability terms for a small security-checking business
 
@@ -47,7 +47,7 @@ is stored in this file.
 
 ## (ii) Cyber-insurance broker — ask for a blank application and 15 minutes
 
-**Send to:** 3–5 independent agencies in `[STATE]` that sell cyber insurance to
+**Send to:** 3–5 US agencies or brokers, remote-friendly, that sell cyber insurance to
 small professional firms (to be picked).
 
 **Subject:** 15 minutes? Which security questions do insurers ask small accounting firms?

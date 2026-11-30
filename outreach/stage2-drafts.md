@@ -1,0 +1,174 @@
+# Stage 2 drafts — for approval only
+
+Status of every message below: **DRAFT — NOT SENT.** Nothing here is sent until the
+owner approves the exact text of that message. Recipients are chosen and
+verified only after approval of the wording.
+
+Placeholders: `[YOUR NAME]`, `[STATE]`, `[CITY]`, `[RECIPIENT]`. No personal data
+is stored in this file.
+
+---
+
+## (i) Lawyer — fixed-fee quote request
+
+**Send to:** 1–3 business or technology lawyers licensed in `[STATE]` (to be picked).
+
+**Subject:** Fixed-fee quote: client authorization form, services agreement and liability terms for a small security-checking business
+
+> Hello `[RECIPIENT]`,
+>
+> I'm starting a small business in `[STATE]` that checks the internet-facing
+> security of small accounting and tax-preparation firms: email authentication
+> (SPF/DMARC), website certificates and security settings, and later
+> authorized vulnerability scans. Before I take any paid work, I'd like a fixed-fee
+> or capped quote for:
+>
+> 1. A client authorization form, signed before any testing. It would cover
+>    scope (domains and IP addresses), testing windows, who may authorize, and
+>    an emergency stop contact.
+> 2. A short master services agreement plus a statement-of-work template.
+> 3. Limitation-of-liability, disclaimer and indemnity terms, including that I
+>    do not certify compliance and that a vulnerability assessment is not a
+>    penetration test.
+> 4. A subcontractor agreement for reselling penetration tests that a certified,
+>    insured firm performs and signs.
+> 5. Your reading of how the FTC Safeguards Rule (16 CFR 314.4(d)(2) and 314.6)
+>    applies to my clients, and any state computer-crime-law issues with
+>    authorized scanning.
+> 6. Whether I should operate under my own name or form an LLC first.
+>
+> Could you tell me your fee and turnaround time? I'm happy to start with a
+> short call.
+>
+> Thank you,
+> `[YOUR NAME]`
+
+---
+
+## (ii) Cyber-insurance broker — ask for a blank application and 15 minutes
+
+**Send to:** 3–5 independent agencies in `[STATE]` that sell cyber insurance to
+small professional firms (to be picked).
+
+**Subject:** 15 minutes? Which security questions do insurers ask small accounting firms?
+
+> Hello `[RECIPIENT]`,
+>
+> I'm building a small service for accounting and tax firms that checks the
+> outside-facing items cyber insurers tend to ask about, such as email
+> authentication, certificates, web security settings and exposed services, and then
+> gives the firm plain-English fixes.
+>
+> To make sure I check what underwriters actually ask, would you share a
+> blank cyber application or supplemental questionnaire you use for small
+> professional-services firms? Could you also spare 15 minutes to tell me which
+> questions trip small firms up most?
+>
+> I'm not asking for client names or referrals.
+>
+> Thank you,
+> `[YOUR NAME]`
+
+Note: no referral fee is offered. Paying insurance producers for referrals can
+be regulated by state insurance law, so that stays out unless a lawyer clears it.
+
+---
+
+## (iii-a) Tech E&O insurance — questions for a broker
+
+**Send to:** a broker who writes technology errors & omissions / cyber liability
+(to be picked; may be the same agency as (ii)).
+
+**Subject:** Quote request: tech E&O + cyber liability for a one-person security-assessment business
+
+> Hello `[RECIPIENT]`,
+>
+> I'm a sole proprietor in `[STATE]` starting a small business that offers
+> (1) free passive checks of public email/web settings, (2) paid, client-authorized
+> external vulnerability assessments and monthly monitoring, and (3) later,
+> penetration tests performed by a certified, insured subcontractor that I
+> resell and project-manage. Expected first-year revenue is small.
+>
+> Could you quote technology E&O plus cyber liability, and answer:
+>
+> 1. What limits do you recommend, and what limits do small-business clients
+>    typically ask vendors to carry?
+> 2. Does the policy cover security-testing and vulnerability-assessment work
+>    specifically? Are there exclusions for this kind of work?
+> 3. Is a subcontractor's work covered under my policy, or must the subcontractor
+>    carry its own coverage and name me as additional insured?
+> 4. Can I add clients as additional insureds if a contract requires it?
+> 5. What written authorization or contract terms does the underwriter expect
+>    me to have in place before any testing?
+> 6. Annual premium, deductible and retroactive date.
+>
+> Thank you,
+> `[YOUR NAME]`
+
+---
+
+## (iii-b) Penetration-test firms — wholesale / subcontract terms
+
+**Send to:** 2–3 firms whose testers hold recognized certifications (to be
+picked and checked before sending).
+
+**Subject:** Partner question: external pentests for small accounting firms
+
+> Hello `[RECIPIENT]`,
+>
+> I run a small security-assessment service for accounting and tax firms. Some
+> of my clients will need an annual external penetration test, which I won't
+> perform myself. I'd like a certified, insured firm to perform and sign the
+> test while I handle scoping, scheduling and client communication.
+>
+> 1. Do you work with resellers or subcontract partners? On what terms (wholesale
+>    price, referral arrangement, or client contracts you directly)?
+> 2. Typical price for an external network pentest of 1–25 IP addresses at a
+>    small firm, and is one retest included?
+> 3. Which certifications do the testers who would do the work hold?
+> 4. What insurance do you carry (E&O / cyber limits)? Can you name my business
+>    as additional insured?
+> 5. What authorization and rules-of-engagement paperwork do you require from
+>    the client?
+> 6. How do you handle client data, given these firms hold taxpayer
+>    information?
+> 7. Turnaround time from signed scope to report.
+>
+> Thank you,
+> `[YOUR NAME]`
+
+---
+
+## (iv) Tool licence questions — to each tool's owner
+
+**Contact channel for each:** to be confirmed from the project's own official
+site before sending. Not yet verified.
+
+**Common body (tool name swapped in):**
+
+> Hello,
+>
+> I'm starting a small paid service that runs security checks for small
+> businesses that have signed a written authorization. The checks run on servers I
+> control; clients receive a written report, never the software itself.
+>
+> Does using `[TOOL]` this way require a commercial or OEM licence or a paid
+> plan? If so, what does it cost, and who should I contact?
+>
+> Thank you,
+> `[YOUR NAME]`
+
+**Tool-specific questions to add:**
+
+- **Nmap (NPSL):** Is running Nmap on my own servers, for scans whose results go
+  into reports for paying clients, allowed without an Nmap OEM licence?
+- **testssl.sh:** Any restriction on using it inside a paid service where the
+  software is not distributed?
+- **dnstwist:** Same question. Also, is reporting lookalike domains it finds
+  for a client within the licence?
+- **Shodan:** Which plan permits using Shodan data in reports for paying
+  clients?
+- **Have I Been Pwned:** Which API plan permits a paid service to run the domain
+  search for a client that has verified ownership of its domain? (This lists
+  breach membership only. No passwords are looked up, per the project's
+  red lines.)

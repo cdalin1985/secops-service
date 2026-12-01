@@ -1,10 +1,10 @@
 # Stage 2 drafts — for approval only
 
-Status of every message below: **DRAFT — NOT SENT.** Nothing here is sent until the
+Status of every message below: **WORDING APPROVED 2026-12-01 — NOT SENT.** Nothing here is sent until the
 owner approves the exact text of that message. Recipients are chosen and
 verified only after approval of the wording.
 
-Placeholders: `[YOUR NAME]`, `[STATE]`, `[CITY]`, `[RECIPIENT]`. No personal data
+Placeholders: `[YOUR NAME]`, `[CITY]`, `[RECIPIENT]`. No personal data
 is stored in this file.
 
 ---
@@ -17,7 +17,7 @@ is stored in this file.
 
 > Hello `[RECIPIENT]`,
 >
-> I'm starting a small business in `[STATE]` that checks the internet-facing
+> I'm starting a small business in Montana that checks the internet-facing
 > security of small accounting and tax-preparation firms: email authentication
 > (SPF/DMARC), website certificates and security settings, and later
 > authorized vulnerability scans. Before I take any paid work, I'd like a fixed-fee
@@ -83,7 +83,7 @@ be regulated by state insurance law, so that stays out unless a lawyer clears it
 
 > Hello `[RECIPIENT]`,
 >
-> I'm a sole proprietor in `[STATE]` starting a small business that offers
+> I'm a sole proprietor in Montana starting a small business that offers
 > (1) free passive checks of public email/web settings, (2) paid, client-authorized
 > external vulnerability assessments and monthly monitoring, and (3) later,
 > penetration tests performed by a certified, insured subcontractor that I

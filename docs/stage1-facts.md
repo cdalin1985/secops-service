@@ -25,7 +25,9 @@ opened ourselves.
 | # | Claim | Status | Source | Notes |
 |---|---|---|---|---|
 | 8 | SSL Labs API needs Qualys's permission for commercial use | **VERIFIED** | Qualys SSL Labs Terms of Use PDF, linked from https://www.ssllabs.com/about/terms.html | "You are not allowed, without our express permission, to: (i) use the API for commercial purposes". The API may be used "only to inspect only sites and servers whose owners have given you permission". |
-| 9 | nmap inside a paid scan service: allowed? | **UNRESOLVED** | https://nmap.org/npsl/ (overview only) | The overview states a goal to "Prohibit redistribution and use of Nmap within proprietary hardware and software products". The licence text (https://svn.nmap.org/nmap/LICENSE) and OEM page (https://nmap.org/oem/) were not read. Stays in blank #5. Stages 0–1 avoid nmap. |
+| 9 | nmap inside a paid scan service: allowed? | **LEANS ALLOWED, confirm** | https://nmap.org/npsl/npsl-annotated.html ; https://nmap.org/oem/ | Annotated NPSL s.6: if you "Externally Deploy" (use "to provide any services to anyone other than You"), the system must "prominently display a notice stating that the system uses the Nmap Security Scanner". OEM licence is for products that "redistribute or use Nmap within the products they distribute". Annotation is not the licence; confirm by email to sales@nmap.com (draft 5). Stages 0-3 still avoid nmap. |
+| 9a | testssl.sh licence | **VERIFIED** | LICENSE file in github.com/drwetter/testssl.sh (shallow clone 2026-12-01) | GPLv2: "You can use it under the terms of GPLv2". GPLv2 has no network-use clause, so running it in a service without distributing it is the standard reading (INFERENCE; counsel confirms). |
+| 9b | dnstwist licence | **VERIFIED** | LICENSE file in github.com/elceef/dnstwist | Apache License 2.0, which permits commercial use. |
 
 ## Email authentication
 

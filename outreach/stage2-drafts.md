@@ -1,6 +1,6 @@
 # Stage 2 drafts — for approval only
 
-Status of every message below: **WORDING APPROVED 2026-12-01 — NOT SENT.** Nothing here is sent until the
+Status of every message below: **WORDING APPROVED 2026-12-01.** Sends are tracked in the send log at the end of this file. Nothing here is sent until the
 owner approves the exact text of that message. Recipients are chosen and
 verified only after approval of the wording.
 
@@ -172,3 +172,21 @@ site before sending. Not yet verified.
   search for a client that has verified ownership of its domain? (This lists
   breach membership only. No passwords are looked up, per the project's
   red lines.)
+
+---
+
+## Send log
+
+| Date (UTC) | Draft | Recipient | Channel | Status |
+|---|---|---|---|---|
+| 2026-12-03 09:36 | (iii-b) pentest partner | Secure Ideas, info@secureideas.com | Gmail | SENT |
+| 2026-12-03 09:36 | (iii-b) pentest partner | Packetlabs, info@packetlabs.net | Gmail | SENT |
+| 2026-12-03 09:36 | (iv) Nmap licence | Nmap, sales@nmap.com | Gmail | SENT |
+| — | (iii-b) pentest partner | DeepStrike | web form only | PENDING |
+| — | (iii-a) tech E&O quote | Insureon | quote form or phone | PENDING |
+| — | (i) lawyer quote | State Bar of Montana referral (licensedlawyer.org/mt) | web form | PENDING |
+| — | (i) lawyer quote | ContractsCounsel | project post (account) | PENDING |
+
+Note: the three sent messages end at "Thank you," with no name in the body; the
+Gmail signature was requested but not appended. The From header carries the
+sender's display name.

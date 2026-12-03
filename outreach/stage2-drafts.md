@@ -196,6 +196,6 @@ Law (directory 403, no firm site found); Leavitt Great West (form only).
 Wexford Insurance (info@wexfordins.com) sells E&O and cyber to Montana
 accounting firms: a fit for draft (ii), not for tech E&O. Not sent.
 
-Note: the first three sent messages end at "Thank you," with no name in the body; the
+Note: all five sent messages end at "Thank you," with no name in the body; the
 Gmail signature was requested but not appended. The From header carries the
 sender's display name.

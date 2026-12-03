@@ -64,3 +64,7 @@ cron job service, $0.00016/minute on the smallest instance.
   SPF and DMARC p=reject read correctly; both certificates correctly
   marked "not checked" (interception detected). Header and redirect results
   went through the container proxy, so they are a format preview only.
+
+## Decisions
+
+- 2026-12-03: owner approved the report format (priority summary, then What we saw / Why it matters / How to fix per item, with the not-a-pentest and no-compliance statement). The real sample still has to run on Render before Stage 3 closes.

@@ -54,10 +54,10 @@ small professional firms (to be picked).
 
 > Hello `[RECIPIENT]`,
 >
-> I'm building a small service for accounting and tax firms that checks the
-> outside-facing items cyber insurers tend to ask about, such as email
-> authentication, certificates, web security settings and exposed services, and then
-> gives the firm plain-English fixes.
+> I'm building a small service for accounting and tax firms that checks what
+> can be seen of a firm from the internet (email settings, website certificates
+> and security settings, and, with the firm's written permission, exposed
+> services) and gives the firm plain-English fixes.
 >
 > To make sure I check what underwriters actually ask, would you share a
 > blank cyber application or supplemental questionnaire you use for small
@@ -182,11 +182,20 @@ site before sending. Not yet verified.
 | 2026-12-03 09:36 | (iii-b) pentest partner | Secure Ideas, info@secureideas.com | Gmail | SENT |
 | 2026-12-03 09:36 | (iii-b) pentest partner | Packetlabs, info@packetlabs.net | Gmail | SENT |
 | 2026-12-03 09:36 | (iv) Nmap licence | Nmap, sales@nmap.com | Gmail | SENT |
-| — | (iii-b) pentest partner | DeepStrike | web form only | PENDING |
-| — | (iii-a) tech E&O quote | Insureon | quote form or phone | PENDING |
-| — | (i) lawyer quote | State Bar of Montana referral (licensedlawyer.org/mt) | web form | PENDING |
-| — | (i) lawyer quote | ContractsCounsel | project post (account) | PENDING |
+| — | (iii-b) pentest partner | DeepStrike | web form only | REPLACED (no email) |
+| 2026-12-03 | (iii-b) pentest partner | Triaxiom Security, info@triaxiomsecurity.com (shown on rendered contact page) | Gmail | SENT |
+| — | (iii-a) tech E&O quote | Insureon | quote form or phone | PENDING: no emailable tech E&O broker found |
+| — | (i) lawyer quote | State Bar of Montana referral (licensedlawyer.org/mt) | web form | REPLACED (no email) |
+| — | (i) lawyer quote | ContractsCounsel | project post (account) | REPLACED (no email) |
+| 2026-12-03 | (i) lawyer quote | Aaron Neilson, Neilson, Smith, Dietrich PLLC (Missoula), aaron@nsdlawfirm.com (nsdlawfirm.com/aaron-neilson) | Gmail | SENT |
 
-Note: the three sent messages end at "Thank you," with no name in the body; the
+Candidates checked and dropped: PurpleSec (pentest page now redirects to AI
+security products; contact is sales@purplesec.ai); Raxis (form only; has a
+partner program, phone 678.421.4544); Red Siege (site unreadable); Cromwell
+Law (directory 403, no firm site found); Leavitt Great West (form only).
+Wexford Insurance (info@wexfordins.com) sells E&O and cyber to Montana
+accounting firms: a fit for draft (ii), not for tech E&O. Not sent.
+
+Note: the first three sent messages end at "Thank you," with no name in the body; the
 Gmail signature was requested but not appended. The From header carries the
 sender's display name.

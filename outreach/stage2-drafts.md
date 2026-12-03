@@ -189,13 +189,15 @@ site before sending. Not yet verified.
 | — | (i) lawyer quote | ContractsCounsel | project post (account) | REPLACED (no email) |
 | 2026-12-03 | (i) lawyer quote | Aaron Neilson, Neilson, Smith, Dietrich PLLC (Missoula), aaron@nsdlawfirm.com (nsdlawfirm.com/aaron-neilson) | Gmail | SENT |
 
+| 2026-12-03 | (ii) broker: blank application + 15 min | Wexford Insurance, info@wexfordins.com (wexfordins.com footer) | Gmail | SENT |
+
 Candidates checked and dropped: PurpleSec (pentest page now redirects to AI
 security products; contact is sales@purplesec.ai); Raxis (form only; has a
 partner program, phone 678.421.4544); Red Siege (site unreadable); Cromwell
 Law (directory 403, no firm site found); Leavitt Great West (form only).
 Wexford Insurance (info@wexfordins.com) sells E&O and cyber to Montana
-accounting firms: a fit for draft (ii), not for tech E&O. Not sent.
+accounting firms: a fit for draft (ii), not for tech E&O. Draft (ii) sent.
 
-Note: all five sent messages end at "Thank you," with no name in the body; the
+Note: all six sent messages end at "Thank you," with no name in the body; the
 Gmail signature was requested but not appended. The From header carries the
 sender's display name.

@@ -188,7 +188,6 @@ site before sending. Not yet verified.
 | — | (i) lawyer quote | State Bar of Montana referral (licensedlawyer.org/mt) | web form | REPLACED (no email) |
 | — | (i) lawyer quote | ContractsCounsel | project post (account) | REPLACED (no email) |
 | 2026-12-03 | (i) lawyer quote | Aaron Neilson, Neilson, Smith, Dietrich PLLC (Missoula), aaron@nsdlawfirm.com (nsdlawfirm.com/aaron-neilson) | Gmail | SENT |
-
 | 2026-12-03 | (ii) broker: blank application + 15 min | Wexford Insurance, info@wexfordins.com (wexfordins.com footer) | Gmail | SENT |
 
 Candidates checked and dropped: PurpleSec (pentest page now redirects to AI

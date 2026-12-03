@@ -1,2 +1,6 @@
 # Local Claude session log (Recall plugin). Holds conversation transcripts; never commit.
 .recall/
+
+# Python bytecode
+__pycache__/
+*.pyc

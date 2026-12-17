@@ -40,8 +40,11 @@ drops TXT answers (facts table rows 20–21). The tool detects the
 interception and marks certificate results "not checked", but header and
 redirect results there also pass through the proxy.
 
-Planned runner: one Render cron job, run by hand. Blocked until the code
-is on GitHub (push currently fails with 403).
+Runner: one Render cron job, run by hand. Created 2026-12-17 as service
+`crn-dchjp2pksfps739dc940` (https://dashboard.render.com/cron/crn-dchjp2pksfps739dc940).
+Render cloned the public repo by URL; no Git provider connection was needed.
+Python is pinned to 3.13 by `.python-version` (Render's default for new
+services is 3.14.10 per https://render.com/docs/python-version, read 2026-12-17).
 
 | Setting | Value |
 |---|---|
@@ -52,11 +55,13 @@ is on GitHub (push currently fails with 403).
 | Build command | `pip install -r requirements.txt` |
 | Start command | `python -m snapshot example.com` |
 | Schedule | `0 0 1 1 *` (once a year; runs are triggered by hand) |
-| Plan / region | starter / oregon |
+| Plan / region | 0.5c-512mb (smallest) / oregon |
 | Auto-deploy | no |
 
-Cost (Render pricing page, read 2026-12-01; VENDOR): $1/month minimum per
-cron job service, $0.00016/minute on the smallest instance.
+Cost (VENDOR, re-read 2026-12-17): $0.00016/minute on the smallest instance
+(plan ID 0.5c-512mb, https://render.com/pricing.md), "prorated by the second";
+"a minimum monthly charge of $1 per cron job service"
+(https://render.com/docs/cronjobs).
 
 ## Test log
 

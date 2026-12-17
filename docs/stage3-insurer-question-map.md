@@ -31,7 +31,7 @@ questionnaires that were not read.
 | Critical patches on internet-facing systems | 11 | — | AUTH-SCAN | Needs an authorized vulnerability scan. A plain web visit shows only the certificate and TLS settings. |
 | MFA for remote access / VPN | 5 | 11a | AUTH-SCAN (exposure only), INTERNAL (MFA) | An authorized scan can find exposed remote-access services such as RDP or a VPN portal. It cannot confirm MFA is enforced. |
 | MFA for webmail | 6 | 11c | INTERNAL | Not checkable from outside without logging in, which we never do. |
-| Annual penetration test | — | 17 | Resold pentest (Stage 7) | Done by the certified subcontractor, not by us. |
+| Annual penetration test | — | 17 | Referred pentest (Stage 7) | Done and contracted by the partner firm, not by us. Referral only, no resale (decision 2026-12-17). |
 | Endpoint protection / EDR / MDR | 9, 14 | 13 | INTERNAL | — |
 | Backups (frequency, offline, immutable, syncing service) | 10, 16 | 10, 10b | INTERNAL | — |
 | Phishing / anti-fraud training | 8, 20 | 18 | INTERNAL | — |

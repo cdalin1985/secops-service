@@ -43,6 +43,13 @@ redirect results there also pass through the proxy.
 Runner: one Render cron job, run by hand. Created 2026-12-17 as service
 `crn-dchjp2pksfps739dc940` (https://dashboard.render.com/cron/crn-dchjp2pksfps739dc940).
 Render cloned the public repo by URL; no Git provider connection was needed.
+The owner chose on 2026-12-17 to make the repo private. After that, a
+redeploy needs Render connected to GitHub: Render's deploy docs say
+"Auto-deploys require a connected Git provider" and that services using "a
+public Git repository URL must be deployed manually"
+(https://render.com/docs/deploys, read 2026-12-17). The docs do not say
+whether runs of an already-built cron job keep working once the repo turns
+private (UNVERIFIED); check with one manual run after the change.
 Python is pinned to 3.13 by `.python-version` (Render's default for new
 services is 3.14.10 per https://render.com/docs/python-version, read 2026-12-17).
 
@@ -78,3 +85,6 @@ Cost (VENDOR, re-read 2026-12-17): $0.00016/minute on the smallest instance
 ## Decisions
 
 - 2026-12-03: owner approved the report format (priority summary, then What we saw / Why it matters / How to fix per item, with the not-a-pentest and no-compliance statement). The real sample still has to run on Render before Stage 3 closes.
+- 2026-12-17: real sample run on Render and sent to the owner. The GitHub
+  repo is to be made private by the owner (the session's GitHub proxy refuses
+  repository settings changes).

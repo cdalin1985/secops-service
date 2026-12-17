@@ -189,6 +189,7 @@ site before sending. Not yet verified.
 | — | (i) lawyer quote | ContractsCounsel | project post (account) | REPLACED (no email) |
 | 2026-12-03 | (i) lawyer quote | Aaron Neilson, Neilson, Smith, Dietrich PLLC (Missoula), aaron@nsdlawfirm.com (nsdlawfirm.com/aaron-neilson) | Gmail | SENT |
 | 2026-12-03 | (ii) broker: blank application + 15 min | Wexford Insurance, info@wexfordins.com (wexfordins.com footer) | Gmail | SENT |
+| 2026-12-17 | (i) lawyer quote (replaces Neilson) | Samuel J. Frederick, Partner, Crowley Fleck PLLP (Bozeman), sfrederick@crowleyfleck.com (crowleyfleck.com/biography/samuel-j-frederick/: technology transactions, software licensing, SaaS; listed in the firm's Information Privacy, Cybersecurity group) | Gmail | SENT, signed with the owner's name |
 
 Candidates checked and dropped: PurpleSec (pentest page now redirects to AI
 security products; contact is sales@purplesec.ai); Raxis (form only; has a
@@ -197,12 +198,28 @@ Law (directory 403, no firm site found); Leavitt Great West (form only).
 Wexford Insurance (info@wexfordins.com) sells E&O and cyber to Montana
 accounting firms: a fit for draft (ii), not for tech E&O. Draft (ii) sent.
 
+Second lawyer (2026-12-17): none sent. Checked and dropped: Worden Thane
+(Missoula; Martin Rogers lists software and IP, but the site offers a contact
+form only); Traverse Legal and Revision Legal (remote tech-law firms, form
+only); Dorsey & Whitney Missoula (site blocks automated reading); Garlington
+Lohn & Robinson and Datsopoulos MacDonald & Lind (no attorney emails shown on
+the pages read); Moulton Bellingham (the IP-page attorney practises estate
+planning and tax); Holland & Hart technology group (no Montana attorneys
+listed); Montana Venture Law (site unreachable); Brown, Dinwiddie & Mazurek
+(no firm site found).
+
+Decision 2026-12-17: the pentest rung is **referral only**. No resale and no
+markup; firms that need a pentest are referred to the partner firm for a
+referral fee, under a written referral agreement with a no-bypass clause.
+Item 4 of draft (i) still says "reselling"; it was sent unchanged because the
+wording is approved. Raise the change with the lawyer on the first call.
+
 ### Replies (checked 2026-12-17)
 
 | Recipient | Reply | Summary |
 |---|---|---|
 | Nmap (Gordon Lyon) | 2026-12-15 | Free licence "generally suffices for SaaS deployments like you described"; OEM licence only if redistributing for internal scans. |
-| Aaron Neilson | 2026-12-03 | Declined: no capacity for new clients. Lawyer still needed. |
+| Aaron Neilson | 2026-12-03 | Declined: no capacity for new clients. Draft (i) sent to Samuel Frederick (Crowley Fleck) on 2026-12-17 instead. |
 | Secure Ideas (Britiney Tackett, CRO) | 2026-12-03, 2026-12-07 | Small external pentest 3-5 days, $10K-$15K; $340/hour; testers hold OSCP, GIAC, CEH, CISSP; E&O $5M (Lloyd's); client signs their SOW + MSA; referral fee likely. Sent a mutual NDA template. Owner replied 2026-12-07 and 2026-12-12 asking for referral terms in writing and a no-bypass clause; no answer yet. |
 | Packetlabs, Triaxiom, Wexford | none | No reply as of 2026-12-17. |
 

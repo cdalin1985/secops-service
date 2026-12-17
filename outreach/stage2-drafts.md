@@ -197,6 +197,15 @@ Law (directory 403, no firm site found); Leavitt Great West (form only).
 Wexford Insurance (info@wexfordins.com) sells E&O and cyber to Montana
 accounting firms: a fit for draft (ii), not for tech E&O. Draft (ii) sent.
 
+### Replies (checked 2026-12-17)
+
+| Recipient | Reply | Summary |
+|---|---|---|
+| Nmap (Gordon Lyon) | 2026-12-15 | Free licence "generally suffices for SaaS deployments like you described"; OEM licence only if redistributing for internal scans. |
+| Aaron Neilson | 2026-12-03 | Declined: no capacity for new clients. Lawyer still needed. |
+| Secure Ideas (Britiney Tackett, CRO) | 2026-12-03, 2026-12-07 | Small external pentest 3-5 days, $10K-$15K; $340/hour; testers hold OSCP, GIAC, CEH, CISSP; E&O $5M (Lloyd's); client signs their SOW + MSA; referral fee likely. Sent a mutual NDA template. Owner replied 2026-12-07 and 2026-12-12 asking for referral terms in writing and a no-bypass clause; no answer yet. |
+| Packetlabs, Triaxiom, Wexford | none | No reply as of 2026-12-17. |
+
 Note: all six sent messages end at "Thank you," with no name in the body; the
 Gmail signature was requested but not appended. The From header carries the
 sender's display name.

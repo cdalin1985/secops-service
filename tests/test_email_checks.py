@@ -135,7 +135,9 @@ class MxDkimTests(unittest.TestCase):
 
     def test_null_mx(self):
         r = FakeResolver(mx={"x.com": [(0, "")]})
-        self.assertIn("Null MX", check_mx("x.com", r)[0].title)
+        finding = check_mx("x.com", r)[0]
+        self.assertIn("Null MX", finding.title)
+        self.assertEqual(finding.evidence, ["MX 0 ."])
 
     def test_dkim_without_selector_not_checked(self):
         self.assertEqual(check_dkim("x.com", FakeResolver())[0].priority, "not-checked")

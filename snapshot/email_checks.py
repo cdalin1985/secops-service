@@ -59,7 +59,7 @@ def check_mx(domain, resolver):
                             "record with p=reject so receivers reject mail claiming to be from it.")]
     if records == [(0, "")] or records == [(0, ".")]:
         return [Finding("mx", "email", "info", "Null MX: domain declares it takes no mail",
-                        "The MX record is the 'null MX' (RFC 7505).", evidence=records)]
+                        "The MX record is the 'null MX' (RFC 7505).", evidence=["MX 0 ."])]
     hosts = [h for _, h in records]
     providers = {identify_mx(h) for h in hosts}
     named = sorted({p for p, _ in providers if p})

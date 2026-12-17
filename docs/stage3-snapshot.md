@@ -69,6 +69,11 @@ Cost (VENDOR, re-read 2026-12-17): $0.00016/minute on the smallest instance
   SPF and DMARC p=reject read correctly; both certificates correctly
   marked "not checked" (interception detected). Header and redirect results
   went through the container proxy, so they are a format preview only.
+- 2026-12-17, Render cron job (run crn-dchjp2pksfps739dc940-1797471401),
+  example.com: "Cron job run finished successfully" in about 13 seconds.
+  System DNS worked; both certificates verified as valid. Findings matched
+  the container run except the certificate items. Fixed afterwards: the null
+  MX evidence printed as a Python tuple; it now reads "MX 0 .".
 
 ## Decisions
 
